@@ -4,7 +4,7 @@
 	Электронная почта для заказов и справки: <a href="mailto:info@lorshop.ru" class="roi_visit">info@lorshop.ru</a>
 </p>
 <p>
-	 Телефон: <img src="/upload/phone.jpg" style="margin: 0px 0px 0px 0px;">
+	 Телефон: <img src="/upload/phone.jpg" alt="картинка" style="margin: 0px 0px 0px 0px;">
 </p>
 <p>
 	 График работы менеджеров: пн-пт 9:00-20:00
