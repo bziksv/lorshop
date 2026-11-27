@@ -10,8 +10,11 @@ Bitrix-интернет-магазин LOR-оборудования и инст�
 |---|---|
 | GitHub | https://github.com/bziksv/lorshop |
 | **Git root** | `lorshop.ru/` (= корень сайта на prod) |
-| Prod IP | `45.90.35.63` |
-| Prod path | `/var/www/lorshop.ru/data/www/lorshop.ru` |
+| Prod (сервер) | `37.46.134.70` (SSH alias `backup` в `~/.ssh/config`) |
+| Выделенный IP (DNS `lorshop.ru`) | `168.113.181.171` |
+| Prod path | `/var/www/lorshop_ru_usr/data/www/lorshop.ru` |
+| Владелец prod | `lorshop_ru_usr:lorshop_ru_usr` |
+| Старый IP (недоступен) | `45.90.35.63` (SSH alias `almamed`) |
 | Домен | https://lorshop.ru |
 | Локально | http://127.0.0.1:8098/ |
 
@@ -118,8 +121,8 @@ Soft-режим:
 
 | | |
 |---|---|
-| SSH / host | `45.90.35.63` |
-| Path | `/var/www/lorshop.ru/data/www/lorshop.ru` |
+| SSH / host | `37.46.134.70` (alias `backup`) |
+| Path | `/var/www/lorshop_ru_usr/data/www/lorshop.ru` |
 | Remote | https://github.com/bziksv/lorshop |
 
 ```bash
