@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Политика обработки персональных данных",
+    "html": "legal-personal-data.html",
+    "png": "legal-personal-data.png",
+    "url": "/upload/legal/legal-personal-data.png"
+  },
+  {
+    "title": "Согласие на обработку персональных данных",
+    "html": "legal-consent.html",
+    "png": "legal-consent.png",
+    "url": "/upload/legal/legal-consent.png"
+  },
+  {
+    "title": "Политика использования cookie-файлов",
+    "html": "legal-cookie.html",
+    "png": "legal-cookie.png",
+    "url": "/upload/legal/legal-cookie.png"
+  },
+  {
+    "title": "Правила применения рекомендательных технологий",
+    "html": "legal-recommendation.html",
+    "png": "legal-recommendation.png",
+    "url": "/upload/legal/legal-recommendation.png"
+  }
+]

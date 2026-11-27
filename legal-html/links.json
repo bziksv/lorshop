@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-11-27T17:33:41.718Z",
+  "documents": [
+    {
+      "title": "Политика обработки персональных данных",
+      "url": "https://lorshop.ru/upload/legal/legal-personal-data.png",
+      "imageUrl": "https://lorshop.ru/upload/legal/legal-personal-data.png",
+      "localImage": "/Users/stanislav/Documents/projects/lorshop/lorshop.ru/upload/legal/legal-personal-data.png"
+    },
+    {
+      "title": "Согласие на обработку персональных данных",
+      "url": "https://lorshop.ru/upload/legal/legal-consent.png",
+      "imageUrl": "https://lorshop.ru/upload/legal/legal-consent.png",
+      "localImage": "/Users/stanislav/Documents/projects/lorshop/lorshop.ru/upload/legal/legal-consent.png"
+    },
+    {
+      "title": "Политика использования cookie-файлов",
+      "url": "https://lorshop.ru/upload/legal/legal-cookie.png",
+      "imageUrl": "https://lorshop.ru/upload/legal/legal-cookie.png",
+      "localImage": "/Users/stanislav/Documents/projects/lorshop/lorshop.ru/upload/legal/legal-cookie.png"
+    },
+    {
+      "title": "Правила применения рекомендательных технологий",
+      "url": "https://lorshop.ru/upload/legal/legal-recommendation.png",
+      "imageUrl": "https://lorshop.ru/upload/legal/legal-recommendation.png",
+      "localImage": "/Users/stanislav/Documents/projects/lorshop/lorshop.ru/upload/legal/legal-recommendation.png"
+    }
+  ]
+}
